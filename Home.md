@@ -1,2 +1,2 @@
-Notes
+### Notes
 * [Initializers](wiki/Initializers "Initializers")
