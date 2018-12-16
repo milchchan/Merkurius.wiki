@@ -1,1 +1,2 @@
-Welcome to the Megalopolis wiki!
+Notes
+* [Initializers](wiki/Initializers "Initializers")
