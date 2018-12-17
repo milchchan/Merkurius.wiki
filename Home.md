@@ -1,2 +1,2 @@
 ### Notes
-* [Initializers](wiki/Initializers "Initializers")
+* [Weight Initializers](wiki/Weight Initializers "Weight Initializers")
