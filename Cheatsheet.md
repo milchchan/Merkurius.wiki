@@ -6,8 +6,8 @@
 |Hyperbolic tangent|Glorot|
 |ReLU|He|
 
-## Loss Functions
-|Binary classification|Multiclass classification|Regression|
-|:--|:--|:--|
-|Binary cross-entropy|Categorical cross-entropy|Mean squared error|
-|Sigmoid|Softmax|Identity|
+## Loss Functions and Activation Functions
+||Binary classification|Multiclass classification|Regression|
+|:--|:--|:--|:--|
+|Loss functions|Binary cross-entropy|Categorical cross-entropy|Mean squared error|
+|Activation functions|Sigmoid|Softmax|Identity|
