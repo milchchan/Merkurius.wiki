@@ -1,4 +1,4 @@
-###Weight Initializers
+### Weight Initializers
 |Activation function|Initializer|
 |:--|:--|
 |Sigmoid|Glorot|
