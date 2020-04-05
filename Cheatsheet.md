@@ -2,8 +2,8 @@
 
 |Activation function|Initializer|
 |:--|:--|
-|Sigmoid|Glorot|
-|Hyperbolic tangent|Glorot|
+|Sigmoid|Glorot (Xavier Initialization)|
+|Hyperbolic tangent|Glorot (Xavier Initialization)|
 |ReLU|He|
 
 ## Loss Functions and Activation Functions
